@@ -11,7 +11,7 @@
 | mode | Defines the style of the title and its contents. Single/Double refers to how many corners are rounded. Note: A peek mode title is double rounded and places the heading and subheading next to each other with a vertical line between. Peek mode also includes a smart-sizing algorithm for the heading and subheading (see satisfied-en) to minimise titular size impact. | plain, single, double, straight, clear | yes | Double rounded style is used. |
 
 ## Generic Style Attributes:
-Note: these attributes are used for adjustment for almost all elements, for some elements, however these are not adjustable, so they may not all work with <page>
+Note: these attributes are used for adjustment for almost all elements, for some elements, however these are not adjustable, so they may not all work with `<title>`
 
 | Name | Description |
 |------|-------------|
