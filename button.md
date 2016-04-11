@@ -9,6 +9,7 @@
 | Attribute Name | Description | Possible Values | Optional? | If Omitted... |
 |----------------|-------------|-----------------|-----------|---------------|
 | mode | Defines the style and function of the button. Big mode is for use as an image as a button, phone is for calling phone numbers, email is to compose a new email to a specified address, url is for web links, allurl is a special case to copy or share all the url buttons in a page. | big, url, phone, email, allurl | yes | The standard button style is used. |
+| color | Alters the color of the text | Hex value with optional alpha value on the end | yes | Default color used (white in most cases). |
 
 ## Generic Style Attributes:
 Note: these attributes are used for adjustment for almost all elements, for some elements, however these are not adjustable, so they may not all work with <page>
