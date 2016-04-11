@@ -28,8 +28,8 @@ Note: these attributes are used for adjustment for almost all elements, for some
 | alpha | Sets the transparency of the element, as a percentage, where 100 is opaque and 0 is completely transparent. |
 
 ## Sub-Elements:
- * [`<title>`]()<br />
- * [`<button>`]()<br />
- * [`<text>`]()<br />
- * [`<image>`]()<br />
- * [`<question>`]()<br />
+ * [`<title>`](title)<br />
+ * [`<button>`](button)<br />
+ * [`<text>`](text)<br />
+ * [`<image>`](image)<br />
+ * [`<question>`](question)<br />
