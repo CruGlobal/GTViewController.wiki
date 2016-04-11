@@ -11,7 +11,7 @@
 | align | Alters the position of the element's box on the page | left, center, right | yes | The default position is used (offsets will still apply). |
 
 ## Generic Style Attributes:
-Note: these attributes are used for adjustment for almost all elements, for some elements, however these are not adjustable, so they may not all work with <page>
+Note: these attributes are used for adjustment for almost all elements, for some elements, however these are not adjustable, so they may not all work with `<image>`
 
 | Name | Description |
 |------|-------------|
