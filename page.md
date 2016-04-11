@@ -14,7 +14,7 @@
 | watermark | Defines a partially transparent .png image to fade into the background of the page above the background color. Included must be .png format: 320x460 (name.png) and 640x920 (name@2x.png) for retina devices, located in Packages/packagename/images. Note: The app does not alter the included image at all - a good watermark image should be completely desaturated, with a black-to-transparent filter applied, and low opacity. | Filename (.png) | yes | No watermark is applied. |
 
 ## Generic Style Attributes:
-Note: these attributes are used for adjustment for almost all elements, for some elements, however these are not adjustable, so they may not all work with <page>
+Note: these attributes are used for adjustment for almost all elements, for some elements, however these are not adjustable, so they may not all work with `<page>`
 
 | Name | Description |
 |------|-------------|
