@@ -13,7 +13,7 @@
 | color | Alters the color of the text | Hex value with optional alpha value on the end | yes | Default color used (white in most cases). |
 
 ## Generic Style Attributes:
-Note: these attributes are used for adjustment for almost all elements, for some elements, however these are not adjustable, so they may not all work with `<text>`
+Note: these attributes are used for adjustment for almost all elements, for some elements, however these are not adjustable, so they may not all work with `<heading>`
 
 | Name | Description |
 |------|-------------|
