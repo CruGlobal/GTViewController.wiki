@@ -15,21 +15,22 @@ This nesting structure is strict, if elements are not inside the correct element
 
 ***
 
-[`<page>`](http://google.com)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;[`<title>`]()<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`<heading>`]()<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`<number>`]()<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`<peekpanel>`]()<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`<subheading>`]()<br />
-&nbsp;&nbsp;&nbsp;&nbsp;[`<button>`]()<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`<image>`]()<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`<panel>`]()<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`<button>`]()<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`<image>`]()<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`<text>`]()<br />
-&nbsp;&nbsp;&nbsp;&nbsp;[`<text>`]()<br />
-&nbsp;&nbsp;&nbsp;&nbsp;[`<image>`]()<br />
-&nbsp;&nbsp;&nbsp;&nbsp;[`<question>`]()<br />
+[`<page>`](page)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;[`<title>`](title)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`<heading>`](heading)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`<number>`](number)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`<peekpanel>`](peekpanel)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`<subheading>`](subheading)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;[`<button>`](button)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`<buttontext>`](buttontext)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`<image>`](image)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`<panel>`](panel)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`<button>`](button)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`<image>`](image)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`<text>`](text)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;[`<text>`](text)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;[`<image>`](image)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;[`<question>`](question)<br />
 
 ## A Note On Page Design:
 
