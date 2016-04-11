@@ -1,0 +1,28 @@
+## Element Overview:
+
+| Element Name | Description | Element Value | Optional? |
+|--------------|-------------|---------------|-----------|
+| number | A high-visibility number to define the page. Useful for defining major points in the package. Resizes itself to match the amount of content in the heading | A single character | yes |
+
+## Element Attributes:
+
+| Attribute Name | Description | Possible Values | Optional? | If Omitted... |
+|----------------|-------------|-----------------|-----------|---------------|
+| size | Alters the size of the text in the text element. | Percentage of default font size (e.g. `125` for 125% of the default text size) | yes | The default text size for the element is used. |
+
+## Generic Style Attributes:
+Note: these attributes are used for adjustment for almost all elements, for some elements, however these are not adjustable, so they may not all work with `<text>`
+
+| Name | Description |
+|------|-------------|
+| x | Absolute horizontal position, in pixels, relative to the top left corner. |
+| y | Absolute vertical position, in pixels, relative to the top left corner. |
+| w | Sets the width of the element, in pixels. |
+| h | Sets the height of the element, in pixels. |
+| xoffset | Adjusts the horizontal position of the element, in pixels, relative to the default position. |
+| yoffset | Adjusts the vertical position of the element, in pixels, relative to the default position. |
+| size | Sets the element's font size, as a percentage of the default size. |
+| alpha | Sets the transparency of the element, as a percentage, where 100 is opaque and 0 is completely transparent. |
+
+## Sub-Elements:
+none
